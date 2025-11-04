@@ -1,0 +1,389 @@
+/* 🌿 styles.css - versión más estética, redondeada y armónica */
+
+/* 🎨 Paleta refinada de verdes suaves y elegantes */
+:root {
+  --mint-cream: #f6fbf4;
+  --sage: #cfe3cf;
+  --pale-leaf: #a8c7a8;
+  --olive-tone: #7da87d;
+  --forest: #466e46;
+  --deep-forest: #2e472e;
+
+  --gold-accent: #d4af37;
+  --rose-accent: #b76e79;
+
+  --text-dark: #2b2b2b;
+  --text-light: #fdfdfd;
+}
+
+/* 🌸 Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🪴 Fondo general */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+  background: linear-gradient(135deg, var(--mint-cream) 0%, var(--sage) 100%);
+  min-height: 100vh;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* 🌼 Intro Video */
+#video-intro {
+  position: fixed;
+  inset: 0;
+  background: var(--forest);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-container {
+  position: relative;
+  width: 90%;
+  max-width: 900px;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+#intro-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 40, 20, 0.65);
+  gap: 1rem;
+}
+
+.video-text {
+  font-size: 3rem;
+  color: var(--mint-cream);
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+  animation: pulse 2s infinite;
+}
+
+/* 🎧 Botones de intro */
+.skip-button,
+.unmute-button {
+  border: none;
+  border-radius: 50px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+  font-weight: 500;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(6px);
+}
+
+.skip-button {
+  background: var(--olive-tone);
+}
+
+.skip-button:hover {
+  background: var(--forest);
+  transform: scale(1.05);
+}
+
+.unmute-button {
+  background: var(--rose-accent);
+}
+
+.unmute-button.active {
+  background: var(--gold-accent);
+}
+
+/* 🌿 Contenido principal */
+#main-content {
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+#main-content.visible {
+  opacity: 1;
+}
+
+.hidden {
+  display: none;
+}
+
+/* 🌸 Marcos de texto */
+.text-frame {
+  background: linear-gradient(135deg, #f9fcf8 0%, #eaf3e8 100%);
+  border: 1px solid var(--pale-leaf);
+  border-radius: 30px;
+  padding: 2rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.text-frame::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 5px;
+  width: 100%;
+  background: linear-gradient(90deg, var(--olive-tone), var(--gold-accent), transparent);
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+/* 🌼 Encabezado */
+.garden-header {
+  text-align: center;
+  padding: 5rem 1rem;
+  background: linear-gradient(180deg, rgba(125, 168, 125, 0.2) 0%, rgba(70, 110, 70, 0.4) 100%);
+  border-radius: 0 0 50px 50px;
+  color: var(--forest);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.garden-header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-style: italic;
+  color: var(--olive-tone);
+  font-size: 1.2rem;
+}
+
+/* 🌺 Mensaje principal */
+#main-message {
+  max-width: 800px;
+  margin: 3rem auto;
+}
+
+.message-content h2 {
+  font-size: 2.5rem;
+  color: var(--forest);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.message-content p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.8;
+}
+
+.code-message {
+  background: #f1f7f0;
+  border-left: 4px solid var(--olive-tone);
+  padding: 1rem 1.5rem;
+  border-radius: 20px;
+  font-family: "Courier New", monospace;
+  color: var(--forest);
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* 🌿 Galería */
+#photo-gallery {
+  padding: 4rem 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.3rem;
+  color: var(--forest);
+  margin-bottom: 2rem;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  margin: 1rem auto;
+  background: linear-gradient(90deg, var(--olive-tone), var(--gold-accent));
+  border-radius: 5px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  padding: 0 2rem;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(50, 70, 50, 0.8);
+  color: var(--text-light);
+  text-align: center;
+  padding: 0.7rem;
+  font-weight: 500;
+  font-size: 1rem;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+/* 💬 Mensajes */
+#friend-messages {
+  padding: 4rem 0;
+}
+
+.messages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.message-card {
+  text-align: center;
+  border-radius: 25px;
+  transition: transform 0.3s ease;
+}
+
+.message-card:hover {
+  transform: translateY(-5px);
+}
+
+.message-card p {
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+.message-card span {
+  color: var(--olive-tone);
+  font-weight: bold;
+}
+
+/* 🌿 Hobbies */
+#hobbies {
+  background: linear-gradient(180deg, rgba(167, 199, 167, 0.2), rgba(100, 130, 100, 0.4));
+  padding: 4rem 0;
+  border-radius: 50px 50px 0 0;
+}
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 2rem;
+}
+
+.hobby-item {
+  text-align: center;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.hobby-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.hobby-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hobby-item h3 {
+  color: var(--forest);
+  margin-bottom: 0.5rem;
+}
+
+/* 🌳 Footer */
+.garden-footer {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: var(--forest);
+  color: var(--text-light);
+  border-top-left-radius: 50px;
+  border-top-right-radius: 50px;
+}
+
+.footer-note {
+  color: var(--gold-accent);
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+/* 🌟 Modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: var(--mint-cream);
+  padding: 2rem;
+  border-radius: 30px;
+  width: 90%;
+  max-width: 500px;
+  border: 2px solid var(--olive-tone);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3);
+}
+
+.close-modal {
+  float: right;
+  font-size: 1.8rem;
+  color: var(--rose-accent);
+  cursor: pointer;
+}
+
+/* 🌸 Animaciones */
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.05); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .video-text { font-size: 2rem; }
+  .garden-header h1 { font-size: 2rem; }
+  .message-content h2 { font-size: 1.8rem; }
+}

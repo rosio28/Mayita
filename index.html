@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Pantalla de inicio con video CORREGIDO -->
+    <div id="video-intro">
+        <div class="video-container">
+            <video id="intro-video" autoplay playsinline>
+                <source src="intro.mp4" type="video/mp4">
+                <source src="intro.webm" type="video/webm">
+                No se puede reproducir :c el video
+            </video>
+            <div class="video-overlay">
+                <h2 class="video-text">Un inicio...</h2>
+                <button id="skip-btn" class="skip-button">Click</button>
+                <!-- Añadir botón para activar sonido -->
+                <button id="unmute-btn" class="unmute-button">🔇 Activar sonido</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido principal (oculto inicialmente) -->
+    <div id="main-content" class="hidden">
+        <!-- Header -->
+        <header class="garden-header">
+            <h1>Bienvenida!!!</h1>
+            <p class="subtitle">Espero que te guste :3</p>
+        </header>
+
+        <!-- Sección de Mensaje Principal -->
+        <section id="main-message" class="text-frame">
+            <div class="container">
+                <div class="message-content">
+                    <h2>Feliz Cumpleaños Mayita!</h2>
+                    <p>Espero que hayas tenido un muy bonito cumpleaños, realmente eres una increíble amiga y una gran persona </p>
+                    <p>La vida nos junto en el momento que mas nos necesitabamos y nos fuimos uniendo poco a poco, cada dia me doy cuenta de lo afortunada que soy de tenerte en mi vida y lo agradecida que estoy de que puedas estar presente.
+                        Quiero que sepas que estoy agradecida de que estes ahi siempre para m, cada vez que me derrumbo tu nunca dudad en aparecer y apoyarme y cuando hago las coas mal, ver esa mira juzgadora y preocupante jskjsk, me doy cuenta que realmente me quieres y estoy tan agradecida de poderte llamar
+                        amiga, estoy agradecida de tener la suerte de tenerte en mi vida, eres esa parte que me complemente, en todas las cosas que hacemos desde nuestras pequeñas travesuras hasta cosas mas serias, quiero seguir en tu vida y quiero que tu sigas en la mia y espero que de aqui a muchos años podamos ese recuer que jamas deseo olviar 
+                    </p>
+                    <p>Te quiero mucho Mayita, espero que tengas una hermosa vida y que todos tus deseos se hagan realidad, 
+                        te mereces eso y mas</p>
+                    <div class="code-message">
+                        <pre><code>// Mensaje para tu
+while (life < infinity) {
+    happiness++;
+    success++;
+    friendship++;
+}
+console.log("Eres la mejor!!!");</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galería de Fotos -->
+        <section id="photo-gallery">
+            <div class="container">
+                <h2 class="section-title">Galería de Recuerdos</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="1.jpg" alt="Recuerdo 1">
+                        <div class="gallery-caption">Karaoke</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="2.jpg" alt="Recuerdo 2">
+                        <div class="gallery-caption">Conociendonos</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="3.jpg" alt="Recuerdo 3">
+                        <div class="gallery-caption">Mas unidas</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="4.jpg" alt="Recuerdo 4">
+                        <div class="gallery-caption">Choques de materias</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="5.jpg" alt="Recuerdo 5">
+                        <div class="gallery-caption">Una depre feliz</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="6.jpg" alt="Recuerdo 6">
+                        <div class="gallery-caption">Casita 1ra vez</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Mensajes de Amigos -->
+        <section id="friend-messages">
+            <div class="container">
+                <h2 class="section-title">Mensajes</h2>
+                <div class="messages-grid">
+                    <div class="message-card text-frame">
+                        <p>"Eres UNICA en el mundo, no permitas que nadie te diga lo contrario"</p>
+
+                    </div>
+                    <div class="message-card text-frame">
+                        <p>"Una alegria especial que ilumina mi vida"</p>
+                    
+                    </div>
+                    <div class="message-card text-frame">
+                        <p>"La mejor amiga que nadie puede tener, pero yo SIII 0w0"</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="hobbies">
+            <div class="container">
+                <h2 class="section-title">Esta eres TU</h2>
+                <div class="hobbies-grid">
+                    <div class="hobby-item text-frame">
+                        <h3>Cuerpo</h3>
+                        <center><img src="7.jpg" alt="Coding" class="hobby-image" width="50%" style="border-radius: 15px;"></center>
+                        <p>10 de 10, chica fuerte y valiente (Una chica hermosa)</p>
+                    </div>
+                    <div class="hobby-item text-frame">
+                        <h3>Mente</h3>
+                        <center><img src="8.jpg" alt="Coding" class="hobby-image" width="50%" style="border-radius: 15px;"></center>
+                        <p>Eres el verdadero concepto de "Ella resuelve" (Muy inteligente)</p>
+                    </div>
+                    <div class="hobby-item text-frame">
+                        <h3>Corazón</h3>
+                        <center><img src="9.jpg" alt="Coding" class="hobby-image" width="50%" style="border-radius: 15px;"></center>
+                        <p>Una chica muy noble y de corazon hermoso (Aunque patea palomas >:v)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="garden-footer">
+            <div class="container">
+                <p>Para ti de Corazón. De Masi</p>
+                <p class="footer-note">Que cada cumpleaños sea mejor que el anterior</p>
+                <p>✌🏻</p>
+            </div>
+        </footer>
+
+        <div id="memory-modal" class="modal">
+            <div class="modal-content text-frame">
+                <span class="close-modal">&times;</span>
+                <img id="modal-image" src="" alt="Recuerdo">
+                <p id="modal-text"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
